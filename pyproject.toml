@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "websec-header-audit"
+version = "0.1.0"
+description = "Zero-dependency CLI auditor for HTTP security headers, cookies, and CORS configuration."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Hammad", email = "graveyard.pc951@gmail.com" }]
+keywords = ["security", "http", "headers", "csp", "hsts", "cors", "appsec"]
+
+[project.scripts]
+websec-header-audit = "websec_header_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["websec_header_audit*"]
